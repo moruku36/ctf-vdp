@@ -12,7 +12,7 @@ CTFの解説、クラウド／Webセキュリティラボの学習記録、Hacke
 | [PumpkinShell (Wiz)](pumpkinshell/) | 全5問クリア、95/100点 |
 | [Pwned Labs](pwned-labs/) | AWS Blue Teaming 3問、Google Storage 1問 |
 | [Prompt Airlines](prompt-airlines/) | 全5問クリア、ライブ環境でも再確認 |
-| [Cloud Security Championship](cloud-security-championship/) | 2問を自力でクリア、4問は公開解説と照合 |
+| [Cloud Security Championship](cloud-security-championship/cloud-security-championship-progress-2026-12-04.md) | 10問が公式受理：自力取得3問、公開解説を参考に再現3問、公開解説のフラグを提出4問 |
 | [The Cloud Hunting Games](cloud-hunting-games/) | 全5問クリア、40点 |
 | [K8s LAN Party](k8s-lan-party/) | 公開解説を使って5問中2問の受理を確認。自力での解答ではない |
 
