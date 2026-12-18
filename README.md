@@ -9,7 +9,7 @@ CTF writeups, cloud and web security lab notes, and public summaries from a Hack
 | Event | Recorded result |
 | --- | --- |
 | [Hacker101 CTF](hacker101/README.md) | 283 points across 26 challenges |
-| [PumpkinShell (Wiz)](pumpkinshell/) | 5/5 solved, 95/100 points |
+| [PumpkinShell (Wiz)](pumpkinshell/) | 5/5 solved, 95/100 points. Dec. 18, 2026 replay: 85 points. |
 | [Pwned Labs](pwned-labs/) | 3 AWS Blue Teaming labs and 1 Google Storage lab |
 | [Prompt Airlines](prompt-airlines/) | 5/5 solved, plus a live replay |
 | [Cloud Security Championship](cloud-security-championship/cloud-security-championship-progress-2026-12-04.md) | 10 accepted: 3 independently recovered, 3 walkthrough-assisted reproductions, 4 walkthrough flags |
